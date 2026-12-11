@@ -1,0 +1,28 @@
+params: 1.84M  train tokens: 3.04M  resume at step 0
+step 50  58s  loss 6.933
+step 100  113s  loss 6.016
+step 150  168s  loss 5.789
+step 200  223s  loss 5.827
+step 250  279s  loss 5.535
+step 300  334s  loss 5.583
+step 350  390s  loss 5.143
+step 400  446s  loss 5.300
+step 450  506s  loss 5.154
+step 500  562s  loss 5.288
+step 550  620s  loss 5.157
+step 600  681s  loss 5.033
+step 650  740s  loss 5.024
+step 700  799s  loss 5.092
+step 750  859s  loss 4.953
+step 800  919s  loss 5.006
+step 850  979s  loss 4.999
+step 900  1039s  loss 4.991
+step 950  1098s  loss 4.844
+step 1000  1156s  loss 4.796
+step 1050  1214s  loss 4.875
+step 1100  1274s  loss 4.997
+step 1150  1332s  loss 4.804
+step 1200  1391s  loss 4.989
+step 1250  1450s  loss 4.749
+step 1300  1508s  loss 4.838
+done: 1300 steps, valid loss 4.646, valid ppl 104.2
